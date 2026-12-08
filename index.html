@@ -216,12 +216,20 @@
     .hero-media {
       position: relative;
     }
-    .hero-media img {
+    .hero-media video {
       width: 100%;
       display: block;
       border-radius: 18px;
       border: 1px solid rgba(255, 255, 255, 0.15);
       box-shadow: var(--shadow-lg);
+      background: var(--navy-950);
+    }
+    .hero-video-caption {
+      display: grid;
+      gap: 4px;
+      margin-top: 12px;
+      color: var(--slate-light);
+      font-size: 0.88rem;
     }
 
     /* Section Headers */
@@ -275,12 +283,6 @@
       display: block;
       border-radius: 12px;
       border: 1px solid #eceae2;
-    }
-    .showcase-card video {
-      width: 100%;
-      display: block;
-      border-radius: 12px;
-      background: var(--navy-950);
     }
     .showcase-caption {
       display: flex;
@@ -491,9 +493,16 @@
             <span>US Letter, A4 &amp; Book 8.5×11</span>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="assets/hero-art-1920x1080.png" alt="DottyPop printable connect-the-dots worksheets and app icon" />
-        </div>
+        <figure class="hero-media">
+          <video controls preload="metadata" poster="assets/hero-art-1920x1080.png" aria-label="DottyPop Quick Start and User Guide">
+            <source src="assets/dottypop-use-guide.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+          </video>
+          <figcaption class="hero-video-caption">
+            <strong>DottyPop Quick Start &amp; User Guide</strong>
+            <span>Five-step walkthrough showing how to load folders or free Starter Packs, tune per-sheet dot counts, apply age presets and A-Z/Star styles, edit dots directly on the canvas with live Connect Preview tracing, and export a printable PDF activity booklet with Cover Title Page and 6-up Answer Key.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -555,16 +564,6 @@
             </div>
           </div>
 
-          <div class="showcase-card">
-            <video controls preload="metadata" poster="assets/hero-art-1920x1080.png">
-              <source src="assets/dottypop-use-guide.mp4" type="video/mp4" />
-              Your browser does not support video playback.
-            </video>
-            <div class="showcase-caption">
-              <h3>DottyPop Quick Start &amp; User Guide</h3>
-              <p>Five-step walkthrough showing how to load folders or free Starter Packs, tune per-sheet dot counts, apply age presets and A-Z/Star styles, edit dots directly on the canvas with live Connect Preview tracing, and export a printable PDF activity booklet with Cover Title Page and 6-up Answer Key.</p>
-            </div>
-          </div>
         </div>
 
         <div class="feature-grid">
